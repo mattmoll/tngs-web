@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pulso · IA de TNGS para recepción, despacho y supervisión en Cedi</title>
+<meta name="description" content="Pulso suma IA dentro de Cedi: triage sugerido para el receptor, móviles sugeridos para el despachador y la cabina en vivo con un agente propio para el supervisor. Tu equipo decide.">
+<meta name="theme-color" content="#0A0B0E">
+<link rel="icon" href="assets/img/pulso.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="pulso">
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="TNGS, inicio"><img src="assets/img/favicon.svg" alt="" width="30" height="30">tngs</a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="productos.html">Productos</a>
+      <a href="ia.html" aria-current="page">Pulso IA <span class="new">Nuevo</span></a>
+      <a href="nosotros.html#clientes">Clientes</a>
+      <a href="nosotros.html">Nosotros</a>
+    </nav>
+    <div class="nav-cta"><a class="btn" href="contacto.html?tema=pulso">Pedí un piloto</a></div>
+    <details class="mnav"><summary>Menú</summary>
+      <nav aria-label="Principal en el teléfono">
+        <a href="productos.html">Productos</a>
+        <a href="ia.html" aria-current="page">Pulso IA <span class="new">Nuevo</span></a>
+        <a href="nosotros.html#clientes">Clientes</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a class="btn" href="contacto.html?tema=pulso">Pedí un piloto</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="p-hero">
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="lockup"><img src="assets/img/pulso.svg" alt="">Pulso <span class="by">IA de TNGS</span></div>
+      <h1><span class="l">Recibí, despachá y supervisá.</span> <span class="l grad">Con Pulso a tu lado.</span></h1>
+      <ul class="benefits">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13" width="4" height="7" rx="1.5"/><rect x="17.5" y="13" width="4" height="7" rx="1.5"/><path d="M19.5 20a3 3 0 0 1-3 2.2H14"/></svg><span>Triage sugerido mientras el receptor carga el llamado.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>El móvil que más conviene, propuesto al despachador.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="m7 12 3-3 2 2 4-4"/></svg><span>Tu cabina en vivo y un agente que responde tus preguntas.</span></li>
+      </ul>
+      <div><a class="btn big" href="contacto.html?tema=pulso">Pedí un piloto sobre tu Cedi
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <p class="legend">Funciona dentro de Cedi, con los datos que ya tenés. Pulso sugiere y cada persona de tu cabina decide.</p>
+      <p class="proof">
+        <span>En <b>3</b> puestos de la cabina</span>
+        <span>Dentro de <b>Cedi</b></span>
+        <span>Tu equipo <b>siempre decide</b></span>
+        <span>Ajustado a <b>tus datos</b></span>
+      </p>
+    </div>
+    <svg class="pulse-line" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#FF5B1F" stop-opacity="0"/><stop offset=".35" stop-color="#FF5B1F"/><stop offset=".65" stop-color="#FFB224"/><stop offset="1" stop-color="#FFB224" stop-opacity="0"/></linearGradient></defs>
+      <path d="M0 44 H520 L540 44 L556 10 L576 74 L594 22 L608 44 H1200"/>
+    </svg>
+  </section>
+
+  <!-- PUESTOS -->
+  <section class="section" id="puestos">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">Pulso en tu cabina</div>
+        <h2>Pulso aparece en la pantalla de cada puesto, no en un sistema aparte</h2>
+        <p>Cada persona de la cabina sigue trabajando en Cedi. Pulso suma una sugerencia en el lugar justo y la decisión queda de su lado.</p>
+      </div>
+      <div class="modules">
+        <a class="mod reveal" href="#receptor">
+          <div class="sys"><span>01 Receptor</span></div>
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13" width="4" height="7" rx="1.5"/><rect x="17.5" y="13" width="4" height="7" rx="1.5"/><path d="M19.5 20a3 3 0 0 1-3 2.2H14"/></svg></div>
+          <h3>Triage inteligente</h3>
+          <p>Mientras se carga el llamado, propone el código de urgencia y las preguntas que faltan, según tus protocolos y tu historia.</p>
+          <div class="out"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>El receptor confirma o cambia el código.</div>
+        </a>
+        <a class="mod reveal" href="#despachador">
+          <div class="sys"><span>02 Despachador</span></div>
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+          <h3>Móviles sugeridos</h3>
+          <p>Ordena las unidades por tiempo de llegada, tipo de móvil y cobertura de la zona, y propone la que más conviene.</p>
+          <div class="out"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>El despachador asigna o elige otro.</div>
+        </a>
+        <a class="mod reveal" href="#supervisor">
+          <div class="sys"><span>03 Supervisor</span></div>
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="m7 12 3-3 2 2 4-4"/></svg></div>
+          <h3>Cabina en vivo con agente propio</h3>
+          <p>Todo el turno en una vista y un agente al que le preguntás por el estado de la cabina y el uso del mes.</p>
+          <div class="out"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Cada respuesta con la fuente del número.</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECEPTOR -->
+  <section class="section" id="receptor" style="padding-top:24px">
+    <div class="wrap">
+      <div class="ai-grid wide-r">
+        <div class="reveal">
+          <div class="eyebrow">01 · Receptor</div>
+          <div class="head" style="margin-bottom:0">
+            <h2>El receptor carga el llamado. Pulso sugiere el código.</h2>
+            <p>Pulso lee la ficha mientras se completa y propone el código de urgencia con el motivo a la vista. Se basa en tus protocolos de triage y en la historia de llamados de tu central, no en reglas genéricas.</p>
+          </div>
+          <ul class="checks" style="margin-top:32px">
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>El código sugerido cambia a medida que entran los datos.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Las preguntas que faltan según tu protocolo, para no olvidar ninguna.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Cada corrección del receptor queda registrada y ajusta las próximas sugerencias.</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="demo" data-demo data-empty="Sin cargar">
+            <div class="demo-h">Cedi · Recepción · línea 3 <span class="rec">EN LÍNEA</span><span class="timer">00:42</span></div>
+            <div class="demo-b">
+              <div class="ficha">
+                <div class="col-h"><span>Ficha del llamado</span><span>Receptor</span></div>
+                <div class="f" data-step="1"><span>Dirección</span><b>Av. Mitre 1450, 3° B, Avellaneda</b></div>
+                <div class="f" data-step="1"><span>Afiliado</span><b>Plan 310 · cuota al día</b></div>
+                <div class="f" data-step="2"><span>Paciente</span><b>Masculino, 64 años</b></div>
+                <div class="f" data-step="3"><span>Motivo</span><b>Dolor de pecho</b></div>
+                <div class="f" data-step="4"><span>Signos</span><b>Sudoración, le falta el aire</b></div>
+                <div class="f" data-step="6"><span>Estado</span><b>Consciente</b></div>
+              </div>
+              <div class="tri-panel">
+                <div class="tp-h"><img src="assets/img/pulso.svg" alt=""><b>Pulso</b><span>Triage sugerido</span></div>
+                <div class="tri wait" data-step="1" data-until="3"><span class="note">Esperando el motivo del llamado</span></div>
+                <div class="tri" data-step="3" data-until="5"><span class="code amarillo">Amarillo</span><span class="note">Provisorio, faltan datos</span></div>
+                <div class="tri red" data-step="5"><span class="code rojo">Código rojo sugerido</span></div>
+                <div class="tp-sec" data-step="3">
+                  <small>Preguntas que faltan</small>
+                  <ul class="qlist">
+                    <li data-done="4">¿Le cuesta respirar?</li>
+                    <li data-done="6">¿Está consciente?</li>
+                    <li>¿Tiene antecedentes cardíacos?</li>
+                  </ul>
+                </div>
+                <div class="tp-sec" data-step="5">
+                  <small>Por qué</small>
+                  <ul class="why">
+                    <li>Dolor de pecho con sudoración y falta de aire, 64 años.</li>
+                    <li>Tu protocolo de dolor torácico lo clasifica como rojo.</li>
+                    <li>9 de cada 10 llamados parecidos en tu central terminaron en rojo.</li>
+                  </ul>
+                </div>
+                <div class="tp-act" data-step="7"><span class="btn">Confirmar código rojo</span><span class="btn ghost">Cambiar</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="caption">Ejemplo con datos ficticios. Pulso sugiere y el receptor decide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESPACHADOR -->
+  <section class="section" id="despachador" style="padding-top:24px">
+    <div class="wrap">
+      <div class="ai-grid wide-l">
+        <div class="reveal">
+          <div class="eyebrow">02 · Despachador</div>
+          <div class="head" style="margin-bottom:0">
+            <h2>El despachador ve primero el móvil que más conviene</h2>
+            <p>Con el código confirmado, Pulso ordena los móviles disponibles y explica por qué sugiere el primero. El despachador asigna con un clic o elige otro.</p>
+          </div>
+          <ul class="checks" style="margin-top:32px">
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Tiempo estimado de llegada de cada unidad.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>El tipo de móvil que pide cada código, según tus reglas.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Cómo queda cubierta cada zona después de asignar.</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="demo">
+            <div class="demo-h"><span class="code rojo">Rojo</span> Av. Mitre 1450, Avellaneda <span class="timer">Confirmado 14:33</span></div>
+            <div class="disp-b">
+              <div class="map">
+                <i class="road r1"></i><i class="road r2"></i><i class="road r3"></i>
+                <svg class="route" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M70 64 C 64 52, 56 46, 48 42 S 38 33, 34 28" vector-effect="non-scaling-stroke"/></svg>
+                <div class="pin inc" style="left:34%;top:28%"><i></i><span>Rojo</span></div>
+                <div class="pin u" style="left:70%;top:64%"><i></i><span>UTIM 12</span></div>
+                <div class="pin free" style="left:20%;top:74%"><i></i><span>UTIM 04</span></div>
+                <div class="pin busy" style="left:66%;top:18%"><i></i><span>MED 07</span></div>
+              </div>
+              <div class="disp-list">
+                <div class="col-h"><span>Móviles sugeridos</span><span>Pulso</span></div>
+                <div class="opt top"><span class="rk">1</span><div><b>UTIM 12</b><small>UTIM con médico, libre en base</small></div><span class="eta">6 min</span></div>
+                <div class="opt"><span class="rk">2</span><div><b>UTIM 04</b><small>Libre, deja zona oeste sin UTIM</small></div><span class="eta">9 min</span></div>
+                <div class="opt"><span class="rk">3</span><div><b>MED 07</b><small>Sin equipo de UTIM, se libera en 4 min</small></div><span class="eta">11 min</span></div>
+                <div class="why-box"><img src="assets/img/pulso.svg" alt=""><p><b>Por qué UTIM 12.</b> El código rojo pide UTIM. Es la más cercana libre y la zona sur queda cubierta con UTIM 09, que se libera en 8 minutos.</p></div>
+                <div class="tp-act"><span class="btn">Asignar UTIM 12</span><span class="btn ghost">Elegir otro</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="caption">Ejemplo con datos ficticios. Pulso sugiere y el despachador decide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPERVISOR -->
+  <section class="section" id="supervisor" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">03 · Supervisor</div>
+        <h2>Mirá tu cabina en vivo y preguntale lo que necesites</h2>
+        <p>Llamados en espera, móviles por estado y demoras por zona en una sola vista. Y un agente propio que conoce tus zonas, tus móviles y tu historia: le preguntás en castellano cómo viene el turno o cómo cerró el mes, y responde con la fuente de cada número.</p>
+      </div>
+      <ul class="qs reveal" aria-label="Ejemplos de preguntas al agente">
+        <li>¿Qué zona tiene más demora ahora?</li>
+        <li>¿Cuántos rojos llevamos este mes?</li>
+        <li>¿En qué horario nos faltaron móviles esta semana?</li>
+        <li>¿Cómo viene diciembre contra noviembre?</li>
+      </ul>
+      <div class="reveal">
+        <div class="demo">
+          <div class="demo-h">Cedi · Supervisión <span class="live">EN VIVO</span><span class="timer-static">Turno tarde · 14:35</span></div>
+          <div class="sup-kpis">
+            <div class="kpi hot"><small>En espera</small><b>3</b></div>
+            <div class="kpi"><small>En curso</small><b>14</b></div>
+            <div class="kpi"><small>Móviles libres</small><b>5 <span>de 18</span></b></div>
+            <div class="kpi"><small>Asignación media</small><b>1:42</b></div>
+            <div class="kpi"><small>Rojos hoy</small><b>9</b></div>
+          </div>
+          <div class="sup-b">
+            <div class="zones">
+              <div class="col-h"><span>Zonas ahora</span><span>Espera más larga</span></div>
+              <div class="zone hot"><b>Sur</b><div class="zbar"><i style="width:88%"></i></div><span>3 en espera · 6 min</span></div>
+              <div class="zone"><b>Oeste</b><div class="zbar"><i style="width:34%"></i></div><span>1 en espera · 2 min</span></div>
+              <div class="zone"><b>Norte</b><div class="zbar"><i style="width:12%"></i></div><span>Sin espera</span></div>
+              <div class="zone"><b>Centro</b><div class="zbar"><i style="width:8%"></i></div><span>Sin espera</span></div>
+              <div class="col-h" style="margin:14px 0 6px"><span>Llamados por hora, hoy</span><span>128</span></div>
+              <div class="bars hours"><i style="height:30%"></i><i style="height:26%"></i><i style="height:38%"></i><i style="height:52%"></i><i style="height:61%"></i><i style="height:57%"></i><i style="height:70%"></i><i class="hi" style="height:92%"></i><i style="height:24%;opacity:.35"></i><i style="height:18%;opacity:.35"></i></div>
+              <div class="col-h" style="margin:14px 0 6px"><span>Móviles por estado</span><span>18</span></div>
+              <div class="fleet"><span class="st libre">5 libres</span><span class="st camino">6 en camino</span><span class="st sitio">5 en domicilio</span><span class="st taller">2 en taller</span></div>
+            </div>
+            <div class="agent" data-demo>
+              <div class="col-h"><span>Agente de tu cabina</span><span>Pulso</span></div>
+              <div class="msg op" data-step="1"><small>Supervisor</small>¿Cómo viene la zona sur?</div>
+              <div class="msg bot" data-step="2"><small>Pulso</small>Hay <b>3 llamados en espera</b>. El más antiguo lleva 6 minutos. Quedan 2 móviles libres en la zona y UTIM 09 se libera en 8 minutos.<div class="src">Fuente: Cedi en vivo · 14:35</div></div>
+              <div class="msg op" data-step="3"><small>Supervisor</small>¿Cuántos rojos tuvimos en noviembre por zona y cuánto tardamos en llegar?</div>
+              <div class="msg bot" data-step="4"><small>Pulso</small>Hubo <b>412 códigos rojos</b>. La zona sur concentra el 38% y tiene la llegada más lenta.
+                <table class="t">
+                  <thead><tr><th>Zona</th><th class="n">Rojos</th><th class="n">Llegada</th><th style="width:30%"></th></tr></thead>
+                  <tbody>
+                    <tr><td>Sur</td><td class="n">157</td><td class="n">9:40</td><td><div class="hbar" style="width:100%"></div></td></tr>
+                    <tr><td>Oeste</td><td class="n">112</td><td class="n">8:15</td><td><div class="hbar" style="width:71%"></div></td></tr>
+                    <tr><td>Norte</td><td class="n">91</td><td class="n">7:50</td><td><div class="hbar" style="width:58%"></div></td></tr>
+                    <tr><td>Centro</td><td class="n">52</td><td class="n">6:30</td><td><div class="hbar" style="width:33%"></div></td></tr>
+                  </tbody>
+                </table>
+                <div class="src">Fuente: Dehi · servicios cerrados del 1 al 30 de noviembre</div>
+              </div>
+              <div class="ask-bar" aria-hidden="true">Preguntale a tu cabina<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            </div>
+          </div>
+        </div>
+        <p class="caption">Ejemplo con datos ficticios.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONEXIÓN -->
+  <section class="section" id="conexion" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head center reveal">
+        <div class="eyebrow">Cómo se conecta</div>
+        <h2>Una capa sobre tus sistemas, no un sistema nuevo</h2>
+        <p>Pulso lee lo que ya cargan tu cabina y tu flota, se ajusta con tu historia y devuelve sus sugerencias dentro de las pantallas de Cedi. Si Pulso no está disponible, Cedi sigue funcionando como hoy.</p>
+      </div>
+      <div class="flow reveal">
+        <div class="flow-col">
+          <div class="flow-label">Lo que Pulso lee</div>
+          <div class="node"><i></i><b>Cedi</b><span>Llamados y fichas</span></div>
+          <div class="node"><i></i><b>Moviles</b><span>Estado de la flota</span></div>
+          <div class="node"><i></i><b>Dehi</b><span>Historia de servicios</span></div>
+          <div class="node"><i></i><b>Tus protocolos</b><span>Códigos y preguntas</span></div>
+        </div>
+        <div class="core"><div class="core-in"><div><img src="assets/img/pulso.svg" alt=""><b>Pulso</b></div></div></div>
+        <div class="flow-col">
+          <div class="flow-label">Dónde aparece</div>
+          <div class="node out"><i></i><b>Receptor</b><span>Código y preguntas sugeridas</span></div>
+          <div class="node out"><i></i><b>Despachador</b><span>Móviles sugeridos</span></div>
+          <div class="node out"><i></i><b>Supervisor</b><span>Cabina en vivo y agente</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGLAS -->
+  <section class="section" id="reglas" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">Reglas de uso</div>
+        <h2>Pulso sugiere. Tu cabina decide.</h2>
+      </div>
+      <div class="rules">
+        <div class="rule reveal"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="m16 11 2 2 4-4"/></svg><h3>Pulso nunca despacha solo</h3><p>El receptor confirma el código y el despachador asigna el móvil. Siempre una persona.</p></div>
+        <div class="rule reveal"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><h3>Todo queda registrado</h3><p>Qué sugirió Pulso, quién lo aceptó o lo cambió y a qué hora. Sirve para auditar y para ajustar las sugerencias.</p></div>
+        <div class="rule reveal"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><h3>Tus datos son tuyos</h3><p>Pulso se ajusta con los datos de tu central solo para tu central. No se comparten con otros clientes ni entrenan modelos de terceros.</p></div>
+        <div class="rule reveal"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0L5 7ZM19 7l-3 7a3 3 0 0 0 6 0l-3-7Z"/></svg><h3>Pensado para la ley argentina</h3><p>Diseñado según la Ley 25.326 de datos personales y la Ley 26.529 de derechos del paciente.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILOTO -->
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">Cómo arranca</div>
+        <h2>Un piloto en un puesto, medido antes y después</h2>
+      </div>
+      <div class="steps three">
+        <div class="step reveal"><h3>Elegimos un puesto</h3><p>Empezamos donde más impacto tenga hoy. En general, el triage en recepción o las sugerencias de despacho.</p></div>
+        <div class="step reveal"><h3>Lo ajustamos a tu central</h3><p>Con tus protocolos y tu historia de llamados, en un entorno de prueba conectado a tu Cedi.</p></div>
+        <div class="step reveal"><h3>Medimos juntos</h3><p>Tiempo hasta el código, tiempo de asignación y cuántas sugerencias aceptó tu equipo. Con los números, decidís si sigue.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <div class="head center reveal">
+        <div class="eyebrow">Preguntas</div>
+        <h2>Lo que nos preguntan antes de empezar</h2>
+      </div>
+      <div class="faq reveal">
+        <details open><summary>¿Pulso puede despachar solo?</summary><p>No. Sugiere el código al receptor y el móvil al despachador, y muestra por qué. Cada decisión la toma una persona de tu cabina.</p></details>
+        <details><summary>¿Tengo que cambiar de sistema o migrar datos?</summary><p>No. Pulso funciona dentro de Cedi y lee lo que ya cargan Cedi, Moviles y Dehi. Las sugerencias aparecen en las mismas pantallas que tu equipo ya conoce.</p></details>
+        <details><summary>¿Cómo se adapta a mi central?</summary><p>Usa tus protocolos de triage, tu historia de llamados y servicios, y las correcciones que hace tu equipo cada día. Por eso sus sugerencias hablan con tus códigos, tus zonas y tus móviles.</p></details>
+        <details><summary>¿Qué le puedo preguntar al agente del supervisor?</summary><p>Lo que pasa ahora en la cabina, como llamados en espera, móviles libres o demoras por zona. Y lo que pasó en el mes, como servicios, códigos y tiempos de llegada. Cada respuesta muestra de dónde sale el número.</p></details>
+        <details><summary>¿Qué pasa si Pulso no está disponible?</summary><p>Cedi sigue funcionando igual. Pulso es una capa aparte: si se corta, la cabina trabaja como siempre y no se pierde nada.</p></details>
+        <details><summary>¿Dónde quedan los datos de los pacientes?</summary><p>En tus sistemas, como hoy. Pulso usa solo lo necesario para cada sugerencia, con proveedores contratados bajo la condición de no usar esos datos para entrenar.</p></details>
+        <details><summary>¿Cuánto cuesta?</summary><p>Depende de los puestos y del volumen de tu operación. Lo definimos con los números del piloto, cuando ya sabés cuánto te rinde.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="wrap">
+    <div class="final reveal">
+      <h2>Traé un llamado difícil y te mostramos qué sugiere Pulso</h2>
+      <p>Un caso real de tu central, y lo recorremos juntos desde la recepción hasta la supervisión.</p>
+      <a class="btn big" href="contacto.html?tema=pulso">Pedí un piloto sobre tu Cedi <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="legend">O escribinos a <a href="mailto:ventas@tngs.com.ar?subject=Pulso">ventas@tngs.com.ar</a> con el asunto Pulso.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="logo" href="index.html"><img src="assets/img/favicon.svg" alt="" width="30" height="30">tngs</a>
+        <p>TNG Software desarrolla los sistemas de despacho, historia, administración, flota y facturación de empresas de emergencias médicas en Argentina.</p>
+      </div>
+      <div><h4>Productos</h4><ul><li><a href="productos.html#cedi">Cedi</a></li><li><a href="productos.html#dehi">Dehi</a></li><li><a href="productos.html#avalon">Avalon</a></li><li><a href="productos.html#moviles">Moviles</a></li><li><a href="productos.html#cafe">Cafe</a></li></ul></div>
+      <div><h4>Pulso IA</h4><ul><li><a href="ia.html#puestos">Qué hace</a></li><li><a href="ia.html#conexion">Cómo se conecta</a></li><li><a href="ia.html#reglas">Reglas de uso</a></li><li><a href="contacto.html?tema=pulso">Pedí un piloto</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="nosotros.html">Nosotros</a></li><li><a href="nosotros.html#clientes">Clientes</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="mailto:ventas@tngs.com.ar">ventas@tngs.com.ar</a></li></ul></div>
+    </div>
+    <div class="foot-base">
+      <span>© <span data-year>2026</span> TNG Software. Argentina.</span>
+      <span><a href="https://twitter.com/TNGSoftware" rel="noopener">X / Twitter</a> · <a href="https://www.facebook.com/TNGSoftware" rel="noopener">Facebook</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
