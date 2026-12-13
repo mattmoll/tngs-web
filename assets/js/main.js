@@ -19,16 +19,41 @@
 
   // Título del hero: la segunda palabra pasa por rápido e inteligente y se queda en eficiente.
   // Corre una sola vez. El lugar de la palabra tiene ancho fijo (CSS), así "Despachá" no se mueve.
+  // Cada palabra se parte en letras que entran y salen escalonadas (--i). El degradé se reparte
+  // sobre la palabra entera: cada letra corre su fondo según su posición, así se ve continuo.
   document.querySelectorAll('[data-rotate]').forEach(function (rot) {
     var words = Array.prototype.slice.call(rot.querySelectorAll('.w'));
     var last = words.length - 1;
+    words.forEach(function (w) {
+      var txt = w.textContent;
+      w.textContent = '';
+      Array.from(txt).forEach(function (ch, k) {
+        var s = document.createElement('span');
+        s.className = 'ch';
+        s.style.setProperty('--i', k);
+        s.textContent = ch;
+        w.appendChild(s);
+      });
+    });
+    function paint() {
+      words.forEach(function (w) {
+        var width = w.offsetWidth;
+        w.querySelectorAll('.ch').forEach(function (c) {
+          c.style.backgroundSize = width + 'px 100%';
+          c.style.backgroundPosition = (-c.offsetLeft) + 'px 0';
+        });
+      });
+    }
     function show(n) {
       words.forEach(function (w, k) { w.classList.toggle('on', k === n); w.classList.toggle('out', k < n); });
     }
-    if (reduce) { show(last); return; }
+    var resizing;
+    window.addEventListener('resize', function () { clearTimeout(resizing); resizing = setTimeout(paint, 120); });
     var i = 0;
     var start = function () {
-      var t = setInterval(function () { i += 1; show(i); if (i >= last) clearInterval(t); }, 1500);
+      paint();
+      if (reduce) { show(last); return; }
+      var t = setInterval(function () { i += 1; show(i); if (i >= last) clearInterval(t); }, 1700);
     };
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(start); else start();
   });
