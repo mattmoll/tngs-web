@@ -623,7 +623,10 @@ img.av{display:block;background:var(--line)}
 @media (max-width:640px){
   .d-only,.m-hide{display:none!important}
   .js .reveal{opacity:1;transform:none;transition:none}
-  /* Home: carrusel con 8 clientes, pasos como pills */
+  /* Home: cards sin alto mínimo, carrusel con 8 clientes, pasos como pills */
+  .suite .card,.suite .card.xl{min-height:0;padding:24px}
+  .suite .card .art{margin:18px -24px -24px;padding:0 24px}
+  .card .foot{padding-top:16px}
   .marquee-track{animation-duration:42s}
   .how{padding-top:72px!important}
   .steps,.steps.three{display:flex;flex-wrap:wrap;gap:8px}
@@ -643,6 +646,13 @@ img.av{display:block;background:var(--line)}
   .mv .card p{display:none}
   .mv .card h3{margin-bottom:0}
   .client-grid>div:last-child{grid-column:1/-1;min-height:64px}
+  /* Pie: las tres columnas en una fila */
+  .foot-grid{grid-template-columns:repeat(3,max-content);justify-content:space-between;gap:28px 14px}
+  .foot-about{contain:inline-size}
+  .foot-grid h4{font-size:11.5px;margin-bottom:10px}
+  .foot-grid ul{gap:7px;font-size:13.5px;white-space:nowrap}
+  .foot-grid li:has(a[href^="mailto"]){display:none}
+  .foot-base{margin-top:36px}
   /* Pulso */
   #puestos,.p-hero .legend,#supervisor .agent .msg[data-step="1"],#supervisor .agent .msg[data-step="2"],#receptor .head p,#receptor .checks,#despachador .head p,#despachador .checks,#supervisor .head p,#supervisor .qs,#supervisor .zones,#conexion,.rule p{display:none}
   .faq details:nth-of-type(2),.faq details:nth-of-type(3),.faq details:nth-of-type(4),.faq details:nth-of-type(5){display:none}
