@@ -181,8 +181,8 @@ body.pulso .code.amarillo{color:var(--yellow)}
 /* ---------- Clients ---------- */
 .clients{padding:84px 0 24px;text-align:center}
 .clients h2{font-size:14px;font-family:var(--mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--faint);margin-bottom:26px}
-.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.marquee-track{display:flex;gap:16px;width:max-content;padding:2px 8px;animation:slide 100s linear infinite}
+.marquee{overflow:hidden}
+.marquee-track{display:flex;gap:16px;width:max-content;padding:2px 8px;animation:slide 150s linear infinite}
 .marquee:hover .marquee-track{animation-play-state:paused}
 @keyframes slide{to{transform:translateX(-50%)}}
 .cl{flex:none;display:grid;place-items:center;height:76px;padding:0 24px;background:#fff;border-radius:14px;box-shadow:0 0 0 1px var(--line)}
@@ -616,4 +616,39 @@ img.av{display:block;background:var(--line)}
   .tl::before{left:58px}
   .head{margin-bottom:40px}
   .site-footer{margin-top:80px}
+}
+
+/* ---------- Celular: versión corta. Nada de esto aplica en escritorio ---------- */
+@media (min-width:641px){.m-only{display:none!important}}
+@media (max-width:640px){
+  .d-only,.m-hide{display:none!important}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  /* Home: carrusel con 8 clientes, pasos como pills */
+  .marquee-track{animation-duration:42s}
+  .how{padding-top:72px!important}
+  .steps,.steps.three{display:flex;flex-wrap:wrap;gap:8px}
+  .step{display:flex;align-items:center;gap:9px;padding:9px 16px 9px 12px;border-radius:999px}
+  .step::before{margin:0;font-size:11.5px}
+  .step h3{font-size:14.5px;margin:0;letter-spacing:-.01em}
+  .step p{display:none}
+  /* Productos */
+  .prod{padding:48px 0;gap:24px}
+  .prod h2{margin-bottom:0}
+  .prod .lead,.with-ai,.prog p{display:none}
+  .feat{margin-top:18px;gap:9px}
+  .feat li:nth-child(n+4){display:none}
+  .prog{padding:14px 16px;align-items:center}
+  .prog b{margin:0}
+  /* Nosotros */
+  .mv .card p{display:none}
+  .mv .card h3{margin-bottom:0}
+  .client-grid>div:last-child{grid-column:1/-1;min-height:64px}
+  /* Pulso */
+  #puestos,.p-hero .legend,#supervisor .agent .msg[data-step="1"],#supervisor .agent .msg[data-step="2"],#receptor .head p,#receptor .checks,#despachador .head p,#despachador .checks,#supervisor .head p,#supervisor .qs,#supervisor .zones,#conexion,.rule p{display:none}
+  .faq details:nth-of-type(2),.faq details:nth-of-type(3),.faq details:nth-of-type(4),.faq details:nth-of-type(5){display:none}
+  #receptor,#despachador,#supervisor,#reglas{padding-bottom:56px}
+  .rules{gap:10px}
+  .rule{display:flex;align-items:center;gap:14px;padding:16px 18px}
+  .rule svg{margin:0;flex:none}
+  .rule h3{margin:0;font-size:16.5px}
 }

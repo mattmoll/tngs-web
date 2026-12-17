@@ -2,13 +2,15 @@
    esto solo suma animaciones de entrada, la demo de Pulso y el armado del mail de contacto. */
 (function () {
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // En celular todo aparece de entrada, sin fundidos, y las demos de Pulso se muestran terminadas.
+  var small = window.matchMedia && window.matchMedia('(max-width: 640px)').matches;
 
   // Año en el pie
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
   // Entradas suaves al hacer scroll
   var reveals = document.querySelectorAll('.reveal');
-  if (!reduce && 'IntersectionObserver' in window) {
+  if (!reduce && !small && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
@@ -76,7 +78,7 @@
         }
       }, 1500);
     }
-    if (reduce || !('IntersectionObserver' in window)) { step = max; paint(); return; }
+    if (reduce || small || !('IntersectionObserver' in window)) { step = max; paint(); return; }
     step = 1; paint();
     // Arranca cuando la demo entra en los dos tercios de arriba de la pantalla, aunque sea más alta que la pantalla.
     var seen = new IntersectionObserver(function (entries) {
