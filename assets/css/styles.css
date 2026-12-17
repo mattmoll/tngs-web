@@ -182,13 +182,15 @@ body.pulso .code.amarillo{color:var(--yellow)}
 .clients{padding:84px 0 24px;text-align:center}
 .clients h2{font-size:14px;font-family:var(--mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--faint);margin-bottom:26px}
 .marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.marquee-track{display:flex;gap:16px;width:max-content;padding:2px 8px;animation:slide 48s linear infinite}
+.marquee-track{display:flex;gap:16px;width:max-content;padding:2px 8px;animation:slide 100s linear infinite}
 .marquee:hover .marquee-track{animation-play-state:paused}
 @keyframes slide{to{transform:translateX(-50%)}}
-.cl{flex:none;display:grid;place-items:center;height:76px;min-width:112px;padding:0 22px;background:#fff;border-radius:14px;box-shadow:0 0 0 1px var(--line)}
-.cl img{display:block;width:auto;height:auto;max-height:44px;max-width:132px}
-.cl.full,.client-grid .lg.full{padding:0;min-width:0;width:76px;overflow:hidden}
-.cl.full img,.client-grid .lg.full img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.cl{flex:none;display:grid;place-items:center;height:76px;padding:0 24px;background:#fff;border-radius:14px;box-shadow:0 0 0 1px var(--line)}
+.cl img{display:block}
+.cl.fill,.client-grid .lg.fill{background:var(--bg)}
+.cl.cover{padding:0;width:156px;overflow:hidden}
+.client-grid .lg.cover{padding:0;overflow:hidden}
+.cl.cover img,.client-grid .lg.cover img{width:100%;height:100%;max-width:none;object-fit:cover}
 
 /* ---------- Sections ---------- */
 .section{padding:112px 0}
@@ -507,10 +509,10 @@ html:not(.js) [data-until]{display:none}
 .mv .card p{font-size:18px}
 .quote{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.03em;line-height:1.2;font-weight:560;max-width:24ch}
 .quote em{font-style:normal;color:var(--brand-text)}
-.client-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.client-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .client-grid div{background:var(--card);padding:20px 12px 16px;min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;font-weight:600;font-size:13.5px;line-height:1.25;letter-spacing:-.01em;color:var(--muted)}
-.client-grid .lg{display:grid;place-items:center;width:100%;max-width:150px;height:76px;padding:8px 12px;background:#fff;border-radius:12px;box-shadow:0 0 0 1px var(--line)}
-.client-grid .lg img{display:block;width:auto;height:auto;max-width:100%;max-height:52px}
+.client-grid .lg{display:grid;place-items:center;width:100%;max-width:170px;height:76px;padding:8px 12px;background:#fff;border-radius:12px;box-shadow:0 0 0 1px var(--line)}
+.client-grid .lg img{display:block;max-width:100%;height:auto}
 .client-grid div:last-child{font-size:16px}
 .client-grid div small{display:block;font-weight:400;font-size:12.5px;color:var(--faint);margin-top:4px;letter-spacing:0}
 .team{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -547,6 +549,7 @@ img.av{display:block;background:var(--line)}
 
 /* ---------- Responsive ---------- */
 @media (max-width:1080px){
+  .client-grid{grid-template-columns:repeat(5,1fr)}
   .nav-links{gap:18px}
   .console{grid-template-columns:1.2fr 1fr}
   .console .col:last-child{display:none}
@@ -567,10 +570,11 @@ img.av{display:block;background:var(--line)}
   .fit-item.rev .fit-art,.prod.rev .prod-art{order:0}
   .foot-grid{grid-template-columns:1fr 1fr}
   .foot-about{grid-column:1/-1}
-  .client-grid{grid-template-columns:repeat(2,1fr)}
+  .client-grid{grid-template-columns:repeat(3,1fr)}
   .ai-band{padding:56px 28px;border-radius:24px}
 }
 @media (max-width:640px){
+  .client-grid{grid-template-columns:repeat(2,1fr)}
   body{font-size:16px}
   .wrap{padding:0 18px}
   .section{padding:80px 0}
