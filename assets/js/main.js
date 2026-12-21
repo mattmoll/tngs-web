@@ -99,10 +99,13 @@
     var label = button ? button.textContent : '';
     if (!ready && note) note.textContent = 'Se abre tu programa de correo con el mensaje listo para enviar a ventas@tngs.com.ar.';
 
+    // ?tema=cedi marca un interés. ?tema=cedi,riven marca varios (lo usa el sitio de Riven).
     var tema = new URLSearchParams(location.search).get('tema');
-    if (tema && /^[a-z]+$/.test(tema)) {
-      var box = form.querySelector('input[name="interes"][value="' + tema + '"]');
-      if (box) box.checked = true;
+    if (tema && /^[a-z]+(,[a-z]+)*$/.test(tema)) {
+      tema.split(',').forEach(function (t) {
+        var box = form.querySelector('input[name="interes"][value="' + t + '"]');
+        if (box) box.checked = true;
+      });
     }
 
     var show = function (html, ok) {

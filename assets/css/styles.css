@@ -18,7 +18,7 @@
 @media (prefers-color-scheme:dark){
   :root{
     --bg:#0D0F13; --bg-2:#12151A; --card:#171A20; --ink:#EDEEF1; --ink-2:#D3D6DC; --muted:#9BA2AD; --faint:#6F7681;
-    --line:#252930; --line-2:#323741; --brand-soft:#2A1710; --brand-text:#FF8A5B; --icon-bg:#2A1710;
+    --line:#252930; --line-2:#323741; --brand-soft:#2A1710; --brand-text:#FF8A5B; --icon-bg:#C2410C;
     --btn:#FF6A2E; --btn-ink:#0D0F13; --btn-hover:#FF844F; --ghost:#1C2027; --ghost-ink:#EDEEF1;
     --shadow:0 1px 2px rgba(0,0,0,.35),0 16px 40px -16px rgba(0,0,0,.7);
   }
@@ -26,7 +26,7 @@
 /* Pulse: siempre oscuro */
 body.pulso{
   --bg:#0A0B0E; --bg-2:#101217; --card:#14171D; --ink:#F1F2F4; --ink-2:#D5D8DD; --muted:#9AA1AC; --faint:#6B727D;
-  --line:#22262E; --line-2:#2F343D; --brand-soft:#2A1710; --brand-text:#FF8A5B; --icon-bg:#2A1710;
+  --line:#22262E; --line-2:#2F343D; --brand-soft:#2A1710; --brand-text:#FF8A5B; --icon-bg:#C2410C;
   --btn:#FF6A2E; --btn-ink:#0A0B0E; --btn-hover:#FF844F; --ghost:#181B22; --ghost-ink:#F1F2F4;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 20px 50px -20px rgba(0,0,0,.8);
 }
@@ -210,10 +210,10 @@ body.pulso .code.amarillo{color:var(--yellow)}
 .suite .card.xl{grid-column:span 4;min-height:340px}
 .suite .card.lg{grid-column:span 3}
 .pmark{display:inline-flex;align-items:center;gap:12px;margin-bottom:18px}
-.pmark i{width:52px;height:52px;flex:none;border-radius:14px;display:grid;place-items:center;background:var(--icon-bg);color:#fff}
-.pmark i svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.pmark b{font-size:22px;font-weight:680;letter-spacing:-.04em}
-.pmark small{display:block;font-size:12.5px;color:var(--faint);font-family:var(--mono);letter-spacing:.02em;margin-top:2px}
+.pmark i{width:40px;height:40px;flex:none;border-radius:11px;display:grid;place-items:center;background:var(--icon-bg);color:#fff}
+.pmark i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pmark b{display:block;font-size:24px;line-height:1.1;font-weight:680;letter-spacing:-.04em}
+.pmark small{display:block;font-size:13px;line-height:1.25;color:var(--faint);font-family:var(--mono);letter-spacing:.02em;margin-top:5px}
 .card h3{font-size:24px;letter-spacing:-.03em;margin-bottom:10px}
 .card p{color:var(--muted);font-size:16px;margin:0}
 .card .foot{margin-top:auto;padding-top:22px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
