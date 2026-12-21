@@ -494,6 +494,11 @@ html:not(.js) [data-until]{display:none}
 .with-ai img{width:28px;height:28px;border-radius:8px;flex:none}
 .with-ai b{color:#fff;font-weight:600}
 .with-ai a{color:#FF8A5B;font-weight:600;text-decoration:none;white-space:nowrap}
+.feat li.plus{margin-top:4px;padding-top:14px;border-top:1px solid var(--line)}
+.feat li.plus b{color:var(--ink);font-weight:650}
+.soon{margin-top:24px;display:flex;gap:12px;align-items:center;padding:14px 18px;border-radius:14px;background:var(--bg-2);border:1px solid var(--line);color:var(--ink-2);font-size:15px}
+.soon b{color:var(--ink);font-weight:650}
+.soon-tag{flex:none;background:var(--brand);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
 .prod-art{background:var(--bg-2);border:1px solid var(--line);border-radius:24px;padding:28px;min-height:360px;display:flex;flex-direction:column;justify-content:center;gap:10px}
 .progs{gap:12px}
 .prog{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
@@ -521,6 +526,9 @@ html:not(.js) [data-until]{display:none}
 img.av{display:block;background:var(--line)}
 .person b{display:block;font-size:17px;letter-spacing:-.02em}
 .person span{font-size:14px;color:var(--muted)}
+.person.partner{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:20px;padding:22px 24px;text-align:left}
+.partner .pl{flex:none;box-sizing:border-box;width:132px;height:84px;padding:10px 14px;border-radius:14px;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.partner .pl img{display:block;width:100%;height:100%;object-fit:contain}
 
 /* ---------- Contacto ---------- */
 .contact{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
@@ -665,6 +673,7 @@ img.av{display:block;background:var(--line)}
   .prod .lead,.with-ai,.prog p{display:none}
   .feat{margin-top:18px;gap:9px}
   .feat li:nth-child(n+4){display:none}
+  .soon{flex-direction:column;align-items:flex-start;gap:8px;margin-top:18px;padding:14px 16px}
   .prog{padding:14px 16px;align-items:center}
   .prog b{margin:0}
   /* Nosotros */
