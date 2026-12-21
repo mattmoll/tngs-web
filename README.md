@@ -21,12 +21,12 @@ $env:PORT=4322; node tools/serve.mjs
 
 | Archivo | Qué es |
 |---|---|
-| `index.html` | Home: hero, consola de Cedi, clientes, los 5 productos, banda de Pulso, para quién, cómo trabajamos |
-| `ia.html` | Pulso, la IA dentro de Cedi: los 3 puestos (receptor, despachador, supervisor) con su demo, conexión, reglas, piloto, preguntas |
-| `productos.html` | Cedi, Dehi, Avalon, Moviles y Cafe en detalle |
+| `index.html` | Home: hero, consola de Cedi, clientes, los productos (Cedi, Dehi, Ávalon, Merlin y Riven), banda de Pulse, para quién, cómo trabajamos |
+| `ia.html` | Pulse, la IA dentro de Cedi: los 3 puestos (receptor, despachador, supervisor) con su demo, conexión, reglas, piloto, preguntas |
+| `productos.html` | Cedi, Dehi, Ávalon, Merlin y Riven en detalle, con acceso a Pulse |
 | `nosotros.html` | Misión, visión, cómo diseñamos, clientes, equipo |
-| `contacto.html` | Formulario que arma el mail a ventas@tngs.com.ar |
+| `contacto.html` | Formulario de consulta. Con la access key de Web3Forms en `data-key` la envía directo, si no arma el mail a ventas@tngs.com.ar |
 
-Estilos en `assets/css/styles.css` (tokens de color arriba, modo oscuro incluido). `assets/js/main.js` solo agrega animaciones, la demo de Pulso y el armado del mail: el sitio se lee completo sin JavaScript.
+Estilos en `assets/css/styles.css` (tokens de color arriba, modo oscuro incluido). `assets/js/main.js` solo agrega animaciones, la demo de Pulse y el envío del formulario (Web3Forms, o el mail si no hay clave): el sitio se lee completo sin JavaScript.
 
 Todas las páginas llevan `noindex` mientras el sitio sea una vista previa. Cuando reemplace a tngs.com.ar, hay que sacar esa línea de cada `.html`.
