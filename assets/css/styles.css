@@ -179,7 +179,7 @@ html:not(.js) .rotator .ghost{visibility:visible}
 
 /* ---------- Clients ---------- */
 .clients{padding:84px 0 24px;text-align:center}
-.clients h2{font-size:14px;font-family:var(--mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--faint);margin-bottom:26px}
+.clients h2{font-size:18px;font-family:var(--mono);font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);margin-bottom:28px}
 .marquee{overflow:hidden}
 .marquee-track{display:flex;gap:16px;width:max-content;padding:2px 8px;animation:slide 150s linear infinite}
 .marquee:hover .marquee-track{animation-play-state:paused}
