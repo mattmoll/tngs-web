@@ -311,12 +311,21 @@ mark{background:color-mix(in srgb,var(--amber) 28%,transparent);color:inherit;bo
 .step h3{font-size:20px;margin-bottom:10px;letter-spacing:-.025em}
 .step p{color:var(--muted);font-size:15.5px;margin:0}
 
-/* Final CTA */
-.final{text-align:center;padding:104px 24px;border-radius:32px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden;isolation:isolate}
-.final::before{content:"";position:absolute;inset:auto -20% -60%;height:120%;background:radial-gradient(closest-side,color-mix(in srgb,var(--brand) 18%,transparent),transparent);z-index:-1}
-.final h2{font-size:clamp(34px,5vw,60px);letter-spacing:-.045em;max-width:15ch;margin:0 auto 22px}
-.final p{font-size:19px;color:var(--muted);max-width:560px;margin:0 auto 34px}
-.final .legend{margin-top:16px}
+/* Final CTA: el mensaje a la izquierda y el botón a la derecha */
+.final{display:grid;grid-template-columns:minmax(0,1fr) auto;border-radius:24px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.final-txt{padding:46px 52px;align-self:center}
+.final h2{font-size:clamp(28px,3.3vw,42px);letter-spacing:-.035em;margin-bottom:12px}
+.final-txt p{font-size:18px;color:var(--muted);max-width:56ch;margin:0;text-wrap:balance}
+.final-act{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:40px 52px;border-left:1px solid var(--line);background:var(--bg-2)}
+.final .btn.big{font-size:18px;padding:17px 30px;border-radius:13px}
+.final .legend{margin:0;max-width:300px;text-align:center;text-wrap:balance}
+@media (max-width:860px){
+  .final{grid-template-columns:minmax(0,1fr)}
+  .final-txt{padding:32px 24px 28px}
+  .final-act{padding:24px;border-left:0;border-top:1px solid var(--line);align-items:stretch}
+  .final .btn.big{justify-content:center;padding:17px 22px;white-space:normal;text-align:center;text-wrap:balance}
+  .final .legend{max-width:none}
+}
 
 /* Footer */
 .site-footer{border-top:1px solid var(--line);margin-top:112px;padding:64px 0 40px;font-size:14.5px;color:var(--muted)}
@@ -641,7 +650,6 @@ img.av{display:block;background:var(--line)}
   .av{width:72px;height:72px;font-size:26px}
   .form .two{grid-template-columns:1fr}
   .form{padding:22px}
-  .final{padding:72px 20px;border-radius:24px}
   .fit-item{padding:24px;border-radius:22px;grid-template-columns:minmax(0,1fr)}
   .fit-item .btn,.prod .btn{white-space:normal}
   .fit-art{padding:16px;min-height:0}
